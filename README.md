@@ -9,8 +9,18 @@ advent-of-code-2026/
 ├── inputs/          # Puzzle inputs & examples (git-ignored)
 ├── problems/        # Problem descriptions in Markdown (git-ignored)
 ├── src/             # Daily TypeScript solutions & shared utilities
-│   ├── utils.ts     # File readers and utilities
 │   └── day01.ts     # Day 1 solution
+│   └── day02.ts     # Day 2 solution
+│   └── day03.ts     # Day 3 solution
+│   └── day04.ts     # Day 4 solution
+│   └── day05.ts     # Day 5 solution
+│   └── day06.ts     # Day 6 solution
+│   └── day07.ts     # Day 7 solution
+│   └── day08.ts     # Day 8 solution
+│   └── day09.ts     # Day 9 solution
+│   └── day10.ts     # Day 10 solution
+│   └── day11.ts     # Day 11 solution
+│   └── day12.ts     # Day 12 solution
 ├── package.json
 └── tsconfig.json
 ```
@@ -50,7 +60,7 @@ pnpm install
 | Day | Puzzle | Part 1 | Part 2 |          Solution          |
 | :-: | :----- | :----: | :----: | :------------------------: |
 | 01  | Day 1  |   ⭐️   |   ⭐️   | [day01.ts](./src/day01.ts) |
-| 02  | Day 2  |   ☆    |   ☆    |             —              |
+| 02  | Day 2  |   ⭐️   |   ⭐️   | [day02.ts](./src/day02.ts) |
 | 03  | Day 3  |   ☆    |   ☆    |             —              |
 | 04  | Day 4  |   ☆    |   ☆    |             —              |
 | 05  | Day 5  |   ☆    |   ☆    |             —              |
