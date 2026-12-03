@@ -84,4 +84,4 @@ class FulminatingFarm {
 
 const farm = new FulminatingFarm("roygbv", "day02.txt");
 console.log("Part One:", farm.executePartOne());
-console.log("Part Two: ", farm.executePartTwo());
+console.log("Part Two:", farm.executePartTwo());
