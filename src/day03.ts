@@ -88,5 +88,5 @@ class FoggyForest {
 }
 
 const forest = new FoggyForest("day03.txt");
-console.log("Squares without rotation:", forest.executePartOne());
-console.log("Squares with rotation:", forest.executePartTwo());
+console.log("Part One:", forest.executePartOne());
+console.log("Part Two:", forest.executePartTwo());
